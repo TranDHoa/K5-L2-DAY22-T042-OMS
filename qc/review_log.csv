@@ -1,0 +1,15 @@
+image,issue,status,reason,reviewer
+d22_wa04.jpg,R_CHILD_REVIEW_FLAG,fixed,"Da review truc quan, xac nhan la tre em va bat can_review theo guideline.",Tran Duc Hoa
+d22_wa08.jpg,R_CHILD_REVIEW_FLAG,fixed,"Da review truc quan, xac nhan la tre em va bat can_review theo guideline.",Tran Duc Hoa
+d22_wa13.jpg,R_CHILD_REVIEW_FLAG,fixed,"Da review truc quan, xac nhan la tre em va bat can_review theo guideline.",Tran Duc Hoa
+d22_wa15.jpg,R_CHILD_REVIEW_FLAG,fixed,"Da review truc quan, xac nhan la tre em va bat can_review theo guideline.",Tran Duc Hoa
+d22_wa17.jpg,R_CHILD_REVIEW_FLAG,fixed,"Da review truc quan, xac nhan la tre em va bat can_review theo guideline.",Tran Duc Hoa
+d22_wa18.jpg,R_CHILD_REVIEW_FLAG,fixed,"Da review truc quan, xac nhan la tre em va bat can_review theo guideline.",Tran Duc Hoa
+d22_wa20.jpg,R_CHILD_REVIEW_FLAG,fixed,"Da review truc quan, xac nhan la tre em va bat can_review theo guideline.",Tran Duc Hoa
+d22_wa04.jpg,R_PENDING,ignored,"Da review truc quan, nhan dung. Giu can_review=true theo guideline.",Vu Thi Thu Huyen
+d22_wa08.jpg,R_PENDING,ignored,"Da review truc quan, nhan dung. Giu can_review=true theo guideline.",Vu Thi Thu Huyen
+d22_wa13.jpg,R_PENDING,ignored,"Da review truc quan, nhan dung. Giu can_review=true theo guideline.",Vu Thi Thu Huyen
+d22_wa15.jpg,R_PENDING,ignored,"Da review truc quan, nhan dung. Giu can_review=true theo guideline.",Vu Thi Thu Huyen
+d22_wa17.jpg,R_PENDING,ignored,"Da review truc quan, nhan dung. Giu can_review=true theo guideline.",Vu Thi Thu Huyen
+d22_wa18.jpg,R_PENDING,ignored,"Da review truc quan, nhan dung. Giu can_review=true theo guideline.",Vu Thi Thu Huyen
+d22_wa20.jpg,R_PENDING,ignored,"Da review truc quan, nhan dung. Giu can_review=true theo guideline.",Vu Thi Thu Huyen
