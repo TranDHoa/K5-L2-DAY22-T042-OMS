@@ -1,9 +1,9 @@
-﻿item,question,answer,evidence,reviewer
-1,Mọi person kể cả trẻ đã có box?,pass,"Đã đối chiếu trực quan đủ 20 ảnh với exports/after/oms.xml và xác nhận đầy đủ box cho mọi person (bao gồm trẻ em).",Tran Duc Hoa
-2,Mọi child_seat kể cả ghế trống đã có box?,pass,"Đã kiểm tra đầy đủ ghế trẻ em có người và ghế trống trên ảnh gốc và xác nhận có box.",Vu Thi Thu Huyen
-3,Seat đúng seat map và trùng ghế có lý do?,pass,"Đã đối chiếu seat map (bao gồm S3/S4/S5) và xác nhận các trường hợp trùng ghế đều có lý do hợp lệ.",Vu Thi Thu Huyen
-4,Age có căn cứ và ca nghi trẻ đã can_review?,pass,"7 trường hợp trẻ em đã được review; After không còn R_CHILD_REVIEW_FLAG và có 7 R_PENDING; age của các person còn lại có căn cứ rõ ràng.",Vu Thi Thu Huyen
-5,Belt khớp bằng chứng nhìn thấy?,pass,"Đã đối chiếu trạng thái dây an toàn với ảnh gốc; không suy đoán khi thiếu bằng chứng.",Vu Thi Thu Huyen
-6,Item đủ cỡ và không phải bộ phận xe?,pass,"Đã kiểm tra trực quan từng item theo guideline; đạt kích thước và không nhầm lẫn với bộ phận xe.",Tran Duc Hoa
-7,Box ôm phần nhìn thấy và occluded đúng?,pass,"After có 39 box và 0 ERROR; đã kiểm tra trực quan độ sát box và thuộc tính occluded đúng quy định.",Tran Duc Hoa
-8,Đã lưu và export XML đủ thuộc tính?,pass,"Merge After: 20 ảnh OMS, 8 ảnh Pose; normalize/check: 39 box, 9 skeleton, 0 ERROR, 7 REVIEW; đã lưu và xuất XML đủ thuộc tính.",Tran Duc Hoa
+﻿"item","question","answer","evidence","reviewer"
+"1","Mọi person kể cả trẻ đã có box?","yes","Đã đối chiếu trực quan đủ 20 ảnh với exports/after/oms.xml và xác nhận đầy đủ box cho mọi person (bao gồm trẻ em).","Tran Duc Hoa"
+"2","Mọi child_seat kể cả ghế trống đã có box?","yes","Đã kiểm tra đầy đủ ghế trẻ em có người và ghế trống trên ảnh gốc và xác nhận có box.","Vu Thi Thu Huyen"
+"3","Seat đúng seat map và trùng ghế có lý do?","yes","Đã đối chiếu seat map (bao gồm S3/S4/S5) và xác nhận các trường hợp trùng ghế đều có lý do hợp lệ.","Vu Thi Thu Huyen"
+"4","Age có căn cứ và ca nghi trẻ đã can_review?","yes","7 trường hợp trẻ em đã được review; After không còn R_CHILD_REVIEW_FLAG và có 7 R_PENDING; age của các person còn lại có căn cứ rõ ràng.","Vu Thi Thu Huyen"
+"5","Belt khớp bằng chứng nhìn thấy?","yes","Đã đối chiếu trạng thái dây an toàn với ảnh gốc; không suy đoán khi thiếu bằng chứng.","Vu Thi Thu Huyen"
+"6","Item đủ cỡ và không phải bộ phận xe?","yes","Đã kiểm tra trực quan từng item theo guideline; đạt kích thước và không nhầm lẫn với bộ phận xe.","Tran Duc Hoa"
+"7","Box ôm phần nhìn thấy và occluded đúng?","yes","After có 39 box và 0 ERROR; đã kiểm tra trực quan độ sát box và thuộc tính occluded đúng quy định.","Tran Duc Hoa"
+"8","Đã lưu và export XML đủ thuộc tính?","yes","Merge After: 20 ảnh OMS, 8 ảnh Pose; normalize/check: 39 box, 9 skeleton, 0 ERROR, 7 REVIEW; đã lưu và xuất XML đủ thuộc tính.","Tran Duc Hoa"

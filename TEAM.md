@@ -2,7 +2,7 @@
 
 ## Thông tin nhóm
 
-- Tên nhóm: [Bổ sung tên nhóm]
+- Tên nhóm: T42
 - Level và ca: L2A, ca sáng (class-a).
 - Mã gói đề: `class-a` (gói `class-a-student`; đối chiếu mã định danh chi tiết trong `qc/pack_manifest.jsonl` nếu có).
 - URL fork: https://github.com/TranDHoa/K5-L23-Day22-OMS
